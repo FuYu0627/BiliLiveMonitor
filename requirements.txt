@@ -1,0 +1,2 @@
+truststore==0.10.5
+miniaudio==1.73
