@@ -1,8 +1,8 @@
 * text=auto
-*.py text eol=lf
-*.spec text eol=lf
-*.md text eol=lf
-*.txt text eol=lf
+*.py text=auto eol=lf
+*.spec text=auto eol=lf
+*.md text=auto eol=lf
+*.txt text=auto eol=lf
 *.ico binary
 *.png binary
 
